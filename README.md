@@ -1,5 +1,5 @@
 # Hey, What`s up? 😆
-### My name Eduardo, and I`m a student passionate about technology!
+### My name is Eduardo, and I`m a student passionate about technology!
 
 # About me 🤔
 📚Currently studying Systems Analysis and Development at FATEC.<br>
